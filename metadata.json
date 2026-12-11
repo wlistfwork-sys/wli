@@ -1,0 +1,6 @@
+{
+  "name": "WORK LINK INTERNATIONAL PVT. LTD. — Employee Collection Portal",
+  "description": "Employee-wise client recruitment collection, payment reference tracking, and private document management portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
